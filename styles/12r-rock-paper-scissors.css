@@ -1,0 +1,87 @@
+*{
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+body{
+  background-color: rgb(1, 1, 15);
+  color: white;
+  font-family: Arial;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+}
+
+.main-container{
+  align-content: center;
+  align-items: center;
+  border: 2px solid white;
+  background-color: rgb(38, 4, 83);
+  justify-content: center;
+}
+
+.title{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.move-icon{
+  height: 80px;
+
+}
+
+.move-button{
+  background-color: transparent;
+  border: 3px solid white;
+  width: 130px;
+  height: 130px;
+  border-radius: 9vw;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.result {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 50px;
+  align-self: center;
+  display: block;
+}
+
+.score{
+  margin-top: 60px;
+}
+
+.reset-score-button,
+.auto-play-button{
+  background-color: white;
+  border: none;
+  font-size: 15px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.yes-button{
+  border: none;
+  background-color: red;
+  border-radius: 3px;
+  color: white;
+  padding: 2px 5px;
+}
+
+.no-button{
+  border: none;
+  background-color: green;
+  border-radius: 3px;
+  color: white;
+  padding: 2px 5px; 
+  margin: 5px;
+}
+.porojo{
+  color: blue;
+}
+
+
+

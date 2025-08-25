@@ -1,0 +1,56 @@
+body{
+  background-color: rgb(1, 1, 15);
+  color: white;
+  font-family: Arial;
+  align-items: center;
+  align-content: center;
+}
+
+.main-container{
+  align-content: center;
+  align-items: center;
+  border: 2px solid white;
+  background-color: rgb(124, 40, 68);
+}
+
+.title{
+  font-size: 6vw;
+  font-weight: bold;
+}
+
+.move-icon{
+  height: 10vw;
+
+}
+
+.move-button{
+  background-color: transparent;
+  border: 3px solid white;
+  min-width: 18vw;
+  min-height: 18vw;
+  max-width: 5vw;
+  max-height: 5vw;
+  border-radius: 9vw;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.result {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 50px;
+}
+
+.score{
+  margin-top: 60px;
+}
+
+.reset-score-button,
+.auto-play-button{
+  background-color: white;
+  border: none;
+  font-size: 15px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
